@@ -1,0 +1,54 @@
+GET http://localhost:5149
+
+###
+
+GET http://localhost:5149/api/blogs
+
+###
+
+GET http://localhost:5149/api/blogs/1
+
+###
+
+POST http://localhost:5149/api/blogs
+Content-Type: application/json
+
+{
+  "id": 5,
+  "title": "Created from request.http",
+  "body": "This blog was added using REST Client"
+}
+
+###
+
+POST http://localhost:5149/api/blogs
+Content-Type: application/json
+
+{
+  "id": 1,
+  "title": "Duplicate Test",
+  "body": "This should fail"
+}
+
+###
+
+PUT http://localhost:5149/api/blogs/5
+Content-Type: application/json
+
+{
+  "title": "Updated Title",
+  "body": "Updated body content"
+}
+
+###
+
+DELETE http://localhost:5149/api/blogs/5
+
+###
+
+GET http://localhost:5149/api/blogs?input=<script>
+
+###
+
+GET http://localhost:5149/api/test/error
+
